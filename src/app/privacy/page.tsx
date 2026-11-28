@@ -46,7 +46,7 @@ const sections = [
     title: "4a. Bonanza Voice en AI (EU AI Act art. 50)",
     paragraphs: [
       "Bonanza Voice is een AI-assistent, geen mens. Aan het begin van elk gesprek, op de website en bij telefoonlijnen die we voor klanten inrichten, wordt gemeld dat je met AI spreekt.",
-      "Bij een gesprek worden je stem, het transcript en eventueel door jou genoemde contactgegevens verwerkt door ElevenLabs. Bij een telefoonlijn van een klant kan ook je telefoonnummer worden verwerkt. Of een gesprek wordt opgenomen, hoor je aan het begin van het gesprek. Gespreksopnames en transcripten van Bonanza Voice worden na 30 dagen automatisch verwijderd.",
+      "Bij een gesprek worden je stem, het transcript en eventueel door jou genoemde contactgegevens verwerkt door ElevenLabs. Bij een telefoonlijn van een klant kan ook je telefoonnummer worden verwerkt. Gespreksopnames en transcripten van Bonanza Voice worden na 30 dagen automatisch verwijderd.",
       "Bij telefoonlijnen die we voor een zakelijke klant inrichten, is die klant de verwerkingsverantwoordelijke en BonanzaLabs de verwerker. Daarvoor sluiten we een verwerkersovereenkomst (zie bonanza-labs.com/verwerkersovereenkomst).",
     ],
   },
