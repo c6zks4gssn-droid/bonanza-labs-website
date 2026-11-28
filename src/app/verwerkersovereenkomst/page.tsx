@@ -41,7 +41,7 @@ export default function DpaPage() {
           "Doorgifte buiten de EER gebeurt alleen met een passende waarborg, zoals het EU-VS Data Privacy Framework of standaardcontractbepalingen.",
         ] },
         { title: "6. AI-transparantie (EU AI Act art. 50)", paragraphs: [
-          "Bij Bonanza Voice hoort elke beller aan het begin van het gesprek dat hij met een AI-assistent spreekt, en of het gesprek wordt opgenomen. De Klant mag deze melding niet laten uitschakelen.",
+          "Bij Bonanza Voice hoort elke beller aan het begin van het gesprek dat hij met een AI-assistent spreekt. De Klant mag deze melding niet laten uitschakelen.",
         ] },
         { title: "7. Bewaren, verwijderen en audit", paragraphs: [
           "Na afloop van de dienst verwijdert BonanzaLabs de gegevens, of geeft ze terug, binnen 30 dagen, tenzij de wet langer bewaren verplicht. De bewaartermijn van gespreksopnames en transcripts wordt per klant schriftelijk vastgelegd.",

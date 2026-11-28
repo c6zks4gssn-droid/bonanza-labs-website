@@ -135,7 +135,7 @@ const terms = [
     title: "9a. Bonanza Voice en AI-transparantie",
     paragraphs: [
       "Bonanza Voice is een AI-assistent. Conform artikel 50 van de EU AI-verordening (AI Act) hoort elke beller aan het begin van ieder gesprek dat hij met een AI-assistent spreekt. Deze melding staat standaard aan en de klant laat haar niet uitschakelen.",
-      "Wordt een gesprek opgenomen of getranscribeerd, dan wordt dat aan het begin van het gesprek gemeld. Gegevens van bellers (zoals telefoonnummer, naam, gespreksinhoud) worden alleen verwerkt om het gesprek af te handelen en de klant te informeren.",
+      "Aan het begin van het gesprek wordt gemeld dat de beller met een AI-assistent spreekt. Gegevens van bellers (zoals telefoonnummer, naam, gespreksinhoud) worden alleen verwerkt om het gesprek af te handelen en de klant te informeren.",
       "Voor de verwerking van gegevens van bellers en gasten van de klant sluiten partijen een verwerkersovereenkomst; het model staat op bonanza-labs.com/verwerkersovereenkomst.",
       "AI kan fouten maken. De klant controleert de ingerichte antwoorden en blijft verantwoordelijk voor afspraken die aan bellers worden bevestigd.",
     ],
