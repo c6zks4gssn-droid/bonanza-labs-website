@@ -1,0 +1,121 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight, Calculator, UtensilsCrossed, HardHat } from "lucide-react";
+import SiteNav from "@/components/site-nav";
+import SiteFooter from "@/components/site-footer";
+import { withPageSocialMetadata } from "@/lib/page-metadata";
+
+const PAGE_URL = "https://www.bonanza-labs.com/tools";
+
+export const metadata: Metadata = withPageSocialMetadata({
+  title: "Gratis rekentools voor horeca en installatie | BonanzaLabs",
+  description:
+    "Twee rekenmodellen die met je eigen cijfers laten zien wat gemiste reserveringen en offertes zonder opvolging je per maand kosten.",
+  alternates: { canonical: PAGE_URL },
+  openGraph: {
+    title: "Gratis rekentools voor horeca en installatie | BonanzaLabs",
+    description:
+      "Bereken wat gemiste reserveringen en niet-opgevolgde offertes je kosten. Met omzet én brutomarge, zonder e-mailadres.",
+    url: PAGE_URL,
+    type: "website",
+  },
+});
+
+const tools = [
+  {
+    href: "/tools/gemiste-reserveringen",
+    icon: UtensilsCrossed,
+    sector: "Horeca",
+    title: "Gemiste reserveringen",
+    text: "Telefoon tijdens de dienst, berichten na sluitingstijd: bereken wat elke gemiste aanvraag je per maand kost.",
+    cta: "Bereken je gemiste omzet",
+  },
+  {
+    href: "/tools/gemiste-offertes",
+    icon: HardHat,
+    sector: "Bouw en installatie",
+    title: "Offertes zonder opvolging",
+    text: "Offertes die na veertien dagen stil worden: bereken wat tijdige opvolging je aan opdrachten oplevert.",
+    cta: "Bereken je gemiste opdrachten",
+  },
+];
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.bonanza-labs.com" },
+    { "@type": "ListItem", position: 2, name: "Tools", item: PAGE_URL },
+  ],
+};
+
+export default function ToolsPage() {
+  return (
+    <main id="main-content" className="light-site light-subpage min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+
+      <SiteNav />
+
+      <section className="px-6 pb-12 pt-36">
+        <div className="mx-auto max-w-3xl text-center">
+          <div className="mx-auto inline-flex rounded-full border border-amber-500/30 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-700">
+            Gratis, geen account nodig
+          </div>
+          <h1 className="mt-6 text-balance text-4xl font-black tracking-tight text-slate-900 sm:text-5xl">
+            Reken eerst uit wat het je kost
+          </h1>
+          <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
+            Twee modellen, allebei met jouw cijfers in plaats van branchegemiddelden. Ze
+            laten de omzet én de marge zien die je misloopt — en of dit je grootste probleem
+            is of niet.
+          </p>
+        </div>
+      </section>
+
+      <section className="px-6 pb-24">
+        <div className="mx-auto grid max-w-4xl gap-6 sm:grid-cols-2">
+          {tools.map((tool) => (
+            <Link
+              key={tool.href}
+              href={tool.href}
+              className="group flex flex-col rounded-3xl border border-slate-200 bg-white p-7 transition hover:border-amber-400 hover:shadow-lg"
+            >
+              <div className="flex items-center gap-3">
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/10">
+                  <tool.icon className="h-5 w-5 text-amber-600" aria-hidden="true" />
+                </span>
+                <span className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                  {tool.sector}
+                </span>
+              </div>
+              <h2 className="mt-5 text-xl font-bold tracking-tight text-slate-900">
+                {tool.title}
+              </h2>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{tool.text}</p>
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-slate-900">
+                {tool.cta}
+                <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
+              </span>
+            </Link>
+          ))}
+        </div>
+
+        <div className="mx-auto mt-10 max-w-4xl rounded-2xl border border-slate-200 bg-slate-50 p-6">
+          <div className="flex items-start gap-3">
+            <Calculator className="mt-0.5 h-5 w-5 text-slate-500" aria-hidden="true" />
+            <p className="text-sm leading-relaxed text-slate-600">
+              Beide tools rekenen alleen met wat je zelf invult en bewaren niets: de waarden
+              staan in de link, niet in een database. Er is geen e-mailadres, account of
+              opvolging nodig.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <SiteFooter />
+    </main>
+  );
+}
