@@ -10,7 +10,8 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "stripe": "^22.3.2",
-    "tailwindcss": "^4.2.4"
+    "tailwindcss": "^4.2.4",
+    "zod": "^4.6.7"
   },
   "scripts": {
     "dev": "node scripts/dev-preview.mjs",
