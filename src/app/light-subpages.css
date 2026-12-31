@@ -8,6 +8,10 @@
 .light-subpage>section[class*="pt-36"]{padding-top:64px}
 .light-subpage [class*="text-white"],.light-subpage [class*="text-gray-"],.light-subpage [class*="text-slate-"]{color:#52606c}
 .light-subpage :is(h1,h2,h3,strong)[class*="text-white"]{color:#101c29}
+/* dark slate cards/buttons on light pages keep white text so contrast stays legible */
+.light-subpage [class*="bg-slate-9"] :is(h1,h2,h3,p,strong,a,span,li,summary){color:#f8fafc}
+.light-subpage [class*="bg-slate-9"][class*="text-white"]{color:#fff}
+.light-subpage [class*="bg-slate-9"] :is(a,button)[class*="bg-white"]{color:#0f172b}
 .light-subpage [class*="text-amber-"],.light-subpage [class*="text-cyan-"],.light-subpage [class*="text-violet-"],.light-subpage [class*="text-emerald-"],.light-subpage [class*="text-blue-"]{color:#087b63}
 .light-subpage [class*="border-white"]{border-color:#dce6e1}
 .light-subpage [class*="bg-white/"],.light-subpage [class*="bg-[#0D1220]"]{background:#fff}
