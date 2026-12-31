@@ -1,3 +1,4 @@
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
 import YouTubeEmbed from "@/components/youtube-embed";
 import { withPageSocialMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
@@ -105,6 +106,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   return (
     <main id="main-content" className="light-site light-subpage min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Kennisbank", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }]} />
 
       <SiteNav />
 

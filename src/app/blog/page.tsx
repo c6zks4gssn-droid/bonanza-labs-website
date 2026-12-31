@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
 import SiteFooter from "@/components/site-footer";
 import SiteNav from "@/components/site-nav";
 import { ArrowRight, Clock, BookOpen, Sparkles } from "lucide-react";
@@ -37,6 +38,7 @@ export default function BlogPage() {
 
   return (
     <main id="main-content" className="light-site light-subpage min-h-screen">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Kennisbank", path: "/blog" }]} />
       <SiteNav />
 
       <section className="relative overflow-hidden border-b border-white/10 px-6 py-24">

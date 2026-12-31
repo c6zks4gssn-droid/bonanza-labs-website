@@ -1,10 +1,11 @@
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
 import { withPageSocialMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = withPageSocialMetadata({
   title: "Gratis quickscan en contact | AI-automatisering vanuit Groningen",
   description:
-    "Vraag een gratis quickscan van 30 minuten aan: we bekijken samen één proces en je krijgt binnen vijf werkdagen een kort verslag met een advies voor de eerste stap.",
+    "Vraag een gratis quickscan van 30 minuten aan. We bekijken één proces en je krijgt binnen vijf werkdagen een kort verslag met advies.",
   alternates: {
     canonical: "https://www.bonanza-labs.com/contact",
   },
@@ -18,5 +19,10 @@ export const metadata: Metadata = withPageSocialMetadata({
 });
 
 export default function ContactLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }]} />
+      {children}
+    </>
+  );
 }
