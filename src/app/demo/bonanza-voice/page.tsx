@@ -1,3 +1,4 @@
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
 import type { Metadata } from "next";
 import DemoShell from "@/components/demos/DemoShell";
 import VoiceDemo from "@/components/demos/VoiceDemo";
@@ -12,8 +13,11 @@ export const metadata: Metadata = withPageSocialMetadata({
 
 export default function Page() {
   return (
+    <>
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Demo Bonanza Voice", path: "/demo/bonanza-voice" }]} />
     <DemoShell badge="Bonanza Voice" title="Zo neemt de assistent een aanvraag aan" intro="Kies een voorbeeldgesprek of speel zelf de beller. De assistent vraagt de gegevens uit, en je ziet de samenvatting die de installateur krijgt. Een medewerker belt daarna terug." productHref="/bonanza-voice" productLabel="Meer over Bonanza Voice">
       <VoiceDemo />
     </DemoShell>
+    </>
   );
 }

@@ -35,7 +35,7 @@ export const metadata: Metadata = withPageSocialMetadata({
     template: "%s | BonanzaLabs",
   },
   description:
-    "BonanzaLabs in Groningen bouwt praktische automatiseringssystemen voor horeca, bouw en installatie, met ServeFlow als 14-dagen pilot voor lokale horecazaken.",
+    "BonanzaLabs in Groningen bouwt praktische automatisering voor horeca, bouw en installatie. Start met de ServeFlow 14-dagen pilot.",
   metadataBase: new URL("https://www.bonanza-labs.com"),
   openGraph: {
     title: "Automatisering voor horeca, bouw en installatie | BonanzaLabs",

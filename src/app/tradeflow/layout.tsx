@@ -1,10 +1,11 @@
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
 import { withPageSocialMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = withPageSocialMetadata({
   title: "TradeFlow — offertes en opvolging automatiseren",
   description:
-    "TradeFlow helpt bouw- en installatiebedrijven aanvraaginformatie, offertevoorbereiding en opvolging overzichtelijker te maken met menselijke controle op prijs en uitzonderingen.",
+    "TradeFlow helpt bouw- en installatiebedrijven aanvraag, offerte en opvolging overzichtelijker te maken, met menselijke controle op prijs.",
   alternates: {
     canonical: "https://www.bonanza-labs.com/tradeflow",
   },
@@ -18,5 +19,10 @@ export const metadata: Metadata = withPageSocialMetadata({
 });
 
 export default function TradeFlowLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "TradeFlow", path: "/tradeflow" }]} />
+      {children}
+    </>
+  );
 }

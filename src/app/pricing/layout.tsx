@@ -1,3 +1,4 @@
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
 import { withPageSocialMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { PRICES, formatEuro } from "@/lib/pricing";
@@ -5,7 +6,7 @@ import { PRICES, formatEuro } from "@/lib/pricing";
 export const metadata: Metadata = withPageSocialMetadata({
   title: "Prijzen — ServeFlow, TradeFlow, Voice en Assessment",
   description:
-    `ServeFlow-pilot ${formatEuro(PRICES.serveflowPilot)}, Flow Assessment ${formatEuro(PRICES.flowAssessment)}, Bonanza Voice-inrichting ${formatEuro(PRICES.bonanzaVoiceSetup)} en TradeFlow vanaf ${formatEuro(PRICES.tradeflowImplementation)}, beheer vanaf ${formatEuro(PRICES.beheerBasis)} per maand. Alle prijzen excl. btw.`,
+    `ServeFlow-pilot ${formatEuro(PRICES.serveflowPilot)}, Flow Assessment ${formatEuro(PRICES.flowAssessment)}, Bonanza Voice-inrichting ${formatEuro(PRICES.bonanzaVoiceSetup)}, TradeFlow vanaf ${formatEuro(PRICES.tradeflowImplementation)}. Beheer vanaf ${formatEuro(PRICES.beheerBasis)} per maand, excl. btw.`,
   alternates: {
     canonical: "https://www.bonanza-labs.com/pricing",
   },
@@ -58,6 +59,7 @@ export default function PricingLayout({ children }: { children: React.ReactNode 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingSchema) }} />
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Prijzen", path: "/pricing" }]} />
       {children}
     </>
   );

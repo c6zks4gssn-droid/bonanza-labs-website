@@ -1,3 +1,4 @@
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
 import { withPageSocialMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 
@@ -9,5 +10,10 @@ export const metadata: Metadata = withPageSocialMetadata({
 });
 
 export default function TermsLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Algemene voorwaarden", path: "/voorwaarden" }]} />
+      {children}
+    </>
+  );
 }

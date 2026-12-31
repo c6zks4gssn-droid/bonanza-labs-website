@@ -10,7 +10,7 @@ import YouTubeEmbed from "@/components/youtube-embed";
 export const metadata: Metadata = withPageSocialMetadata({
   title: "ServeFlow — AI reserveringsflow voor horeca",
   description:
-    `ServeFlow richt één reserveringsflow in voor je restaurant met automatische bevestiging, herinnering en annulering via WhatsApp. 14-dagen pilot, ${formatEuro(PRICES.serveflowPilot)} ex. btw, geen abonnement.`,
+    `ServeFlow richt één reserveringsflow in voor je restaurant: bevestiging, herinnering en annulering via WhatsApp. Pilot 14 dagen, ${formatEuro(PRICES.serveflowPilot)} ex. btw.`,
   alternates: { canonical: "https://www.bonanza-labs.com/serveflow" },
   openGraph: {
     title: "ServeFlow — AI reserveringsflow voor horeca",

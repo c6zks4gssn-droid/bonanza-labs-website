@@ -1,3 +1,4 @@
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
 import type { Metadata } from "next";
 import DemoShell from "@/components/demos/DemoShell";
 import ServeFlowDemo from "@/components/demos/ServeFlowDemo";
@@ -12,8 +13,11 @@ export const metadata: Metadata = withPageSocialMetadata({
 
 export default function Page() {
   return (
+    <>
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Demo ServeFlow", path: "/demo/serveflow" }]} />
     <DemoShell badge="ServeFlow" title="Reserveren via chat, bij een fictief restaurant" intro="Vraag naar openingstijden of allergenen, of reserveer een tafel. Restaurant De Voorbeeldkeuken bestaat niet: beschikbaarheid en menu zijn voorbeeldgegevens." productHref="/serveflow" productLabel="Meer over ServeFlow">
       <ServeFlowDemo />
     </DemoShell>
+    </>
   );
 }
