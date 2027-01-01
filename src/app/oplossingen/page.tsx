@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {
   ArrowRight,
+  Bot,
   Building2,
   CheckCircle2,
   FileText,
@@ -60,6 +61,15 @@ const solutions = [
     icon: FileText,
   },
   {
+    name: "AI-afdeling",
+    audience: "Grotere organisaties",
+    description:
+      "Voor bedrijven die de AI-agenda bij één aanspreekpunt willen beleggen: roadmap, agents in productie en het beheer eromheen, met een vaste maandprijs.",
+    href: "/ai-afdeling",
+    accent: "border-cyan-400/25 bg-cyan-400/5",
+    icon: Bot,
+  },
+  {
     name: "Review-automatisering",
     audience: "Horeca & bouw",
     description:
@@ -114,7 +124,7 @@ export default function OplossingenPage() {
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-300">Oplossingen</p>
           <h2 className="mt-4 text-3xl font-black md:text-4xl">
-            Drie routes, ieder rond één herkenbaar probleem
+            Elke oplossing rond één herkenbaar probleem
           </h2>
 
           <div className="mt-10 grid gap-5 md:grid-cols-3">

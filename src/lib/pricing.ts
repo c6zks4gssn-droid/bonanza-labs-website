@@ -41,6 +41,16 @@ export const PRICES = {
   abonnementStart: 19900,
   abonnementGroei: 34900,
   abonnementPro: 49900,
+
+  // AI-afdeling (besluit 1 januari 2027; zie PRIJSSTANDAARD.md). Alleen via
+  // offerte na de Readiness Scan; geen Stripe-knop op de site.
+  aiReadinessScan: 450000,
+  aiDepartmentBasis: 1250000,
+  aiDepartmentEmbedded: 1750000,
+  aiProjectSupport: 850000,
+  aiProjectVoice: 950000,
+  aiProjectKyc: 750000,
+  aiProjectContent: 550000,
 } as const;
 
 // Bonanza Voice: belminuten per maand en de prijs per extra minuut.

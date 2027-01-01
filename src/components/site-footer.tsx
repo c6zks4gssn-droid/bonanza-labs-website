@@ -28,6 +28,7 @@ export default function SiteFooter({ light = true }: { light?: boolean }) {
             <Link href="/tradeflow" className="hover:text-white">TradeFlow</Link>
             <Link href="/onderhoudsherinneringen" className="hover:text-white">TradeFlow Onderhoud</Link>
             <Link href="/bonanza-voice" className="hover:text-white">Bonanza Voice</Link>
+            <Link href="/ai-afdeling" className="hover:text-white">AI-afdeling</Link>
             <Link href="/oplossingen" className="hover:text-white">Alle oplossingen</Link>
           </div>
         </div>
