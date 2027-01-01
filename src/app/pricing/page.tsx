@@ -375,6 +375,37 @@ export default function PricingPage() {
         </div>
       </section>
 
+      <section id="ai-afdeling" className="mx-auto max-w-6xl px-6 pb-16" aria-labelledby="ai-afdeling-titel">
+        <h2 id="ai-afdeling-titel" className="mb-4 text-3xl font-black">AI-afdeling (doorlopend)</h2>
+        <p className="max-w-3xl text-white/60">
+          Voor grotere organisaties: wij nemen de AI-agenda over tegen een vaste maandprijs. We starten altijd met de betaalde Readiness Scan en daarna een vast ritme van zes maanden. Alle prijzen excl. btw.
+        </p>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          <article className="rounded-3xl border border-white/10 p-8">
+            <h3 className="text-xl font-black">AI Readiness Scan</h3>
+            <p className="mt-3 text-3xl font-black">{formatEuro(PRICES.aiReadinessScan)}</p>
+            <p className="mt-1 text-sm text-white/60">eenmalig, excl. btw · verrekend met de eerste maand</p>
+            <p className="mt-4 text-sm leading-relaxed text-white/60">Twee weken: audit van processen, data en tools, quick wins, 12-maands roadmap en KPI-baseline.</p>
+          </article>
+          <article className="rounded-3xl border border-white/10 p-8">
+            <h3 className="text-xl font-black">AI-afdeling — Basis</h3>
+            <p className="mt-3 text-3xl font-black">{formatEuro(PRICES.aiDepartmentBasis)}<span className="text-base font-semibold text-white/60"> per maand</span></p>
+            <p className="mt-1 text-sm text-white/60">excl. btw · ± 6 dagen per maand · 6 maanden minimum</p>
+            <p className="mt-4 text-sm leading-relaxed text-white/60">Roadmap, governance, prioriteiten, aansturen van de uitvoering en maandrapport.</p>
+          </article>
+          <article className="rounded-3xl border border-white/10 p-8">
+            <h3 className="text-xl font-black">AI-afdeling — Embedded</h3>
+            <p className="mt-3 text-3xl font-black">{formatEuro(PRICES.aiDepartmentEmbedded)}<span className="text-base font-semibold text-white/60"> per maand</span></p>
+            <p className="mt-1 text-sm text-white/60">excl. btw · ± 10 dagen per maand · vanaf maand 4</p>
+            <p className="mt-4 text-sm leading-relaxed text-white/60">Meerdere werkstromen live; stuurt interne en externe bouwers aan.</p>
+          </article>
+        </div>
+        <p className="mt-6 text-sm text-white/50">
+          Projecten apart (support-agent, voice-agent, KYC-triage, contentpipeline) volgens offerte.{" "}
+          <Link href="/ai-afdeling" className="underline">Bekijk de AI-afdeling</Link>.
+        </p>
+      </section>
+
       <section className="mx-auto max-w-6xl px-6 pb-16" aria-labelledby="maatwerk-prijzen">
         <h2 id="maatwerk-prijzen" className="mb-8 text-3xl font-black">Inrichting op maat</h2>
         <div className="grid gap-6 md:grid-cols-2">
