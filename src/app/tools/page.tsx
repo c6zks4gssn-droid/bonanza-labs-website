@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Bot, Calculator, UtensilsCrossed, HardHat } from "lucide-react";
+import { ArrowRight, Bot, Calculator, HardHat, ShieldCheck, UtensilsCrossed } from "lucide-react";
 import SiteNav from "@/components/site-nav";
 import SiteFooter from "@/components/site-footer";
 import { withPageSocialMetadata } from "@/lib/page-metadata";
@@ -29,6 +29,14 @@ const tools = [
     title: "Gemiste reserveringen",
     text: "Telefoon tijdens de dienst, berichten na sluitingstijd: bereken wat elke gemiste aanvraag je per maand kost.",
     cta: "Bereken je gemiste omzet",
+  },
+  {
+    href: "/tools/security-check",
+    icon: ShieldCheck,
+    sector: "Elke site",
+    title: "Security-check",
+    text: "Headers, CSP, TLS en mailauthenticatie: zie in seconden hoe je site ervoor staat en wat je eerst fixt.",
+    cta: "Check je site",
   },
   {
     href: "/tools/ai-check",
