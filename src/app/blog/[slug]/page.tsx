@@ -78,6 +78,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const service = post.category === "Bonanza Voice" ? { href: "/bonanza-voice", name: "Bonanza Voice" }
     : post.category === "ServeFlow" ? { href: "/serveflow", name: "ServeFlow" }
     : post.category === "TradeFlow" ? { href: "/tradeflow", name: "TradeFlow" }
+    : post.category === "AI-afdeling" ? { href: "/ai-afdeling", name: "AI-afdeling" }
     : { href: "/oplossingen", name: "onze oplossingen" };
   const style = accentStyles[post.accent];
   const related = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 2);
