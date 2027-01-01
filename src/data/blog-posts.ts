@@ -323,6 +323,167 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+
+  {
+    slug: "wat-kost-een-ai-afdeling",
+    title: "Wat kost een AI-afdeling? Scan, retainer en projecten",
+    description:
+      "Wat een AI-afdeling als dienst kost: een betaalde readiness-scan, een vast maandbedrag voor een fractional Head of AI en projecten met vaste prijzen.",
+    category: "AI-afdeling",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    readTime: "6 min",
+    accent: "violet",
+    intro:
+      "Een eigen AI-afdeling kost al snel een paar ton per jaar. Een fractional Head of AI met een vaste maandprijs is de tussenweg. Dit zijn de drie bouwstenen en wat ze kosten.",
+    sections: [
+      {
+        heading: "Drie manieren om AI in huis te halen",
+        paragraphs: [
+          "Je kunt een Chief AI Officer in dienst nemen, een intern team bouwen of de functie als dienst afnemen. De eerste twee zijn duur en traag; de derde is sneller en kleiner.",
+        ],
+        bullets: [
+          "Fulltime Head of AI: hoge salariskosten en maanden werving",
+          "Intern team: één leider plus twee bouwers, moeilijk te vinden",
+          "Fractional: vaste dagen per maand, direct starten",
+        ],
+      },
+      {
+        heading: "Wat de markt vraagt",
+        paragraphs: [
+          "Fulltime chief AI officers zitten in de VS op een basissalaris van ruwweg $300.000 tot $750.000 per jaar. Fractional rollen liggen tussen de $3.000 en $30.000 per maand, afhankelijk van het aantal dagen en de verantwoordelijkheid.",
+        ],
+        callout:
+          "Een fractional Head of AI kost in de VS doorgaans $8.000 tot $14.000 per maand bij ongeveer 14 uur per week.",
+      },
+      {
+        heading: "Het model bij BonanzaLabs",
+        paragraphs: [
+          "Wij werken met drie vaste stappen, zodat je vooraf weet waar je aan begint.",
+        ],
+        bullets: [
+          "AI Readiness Scan, €4.500 eenmalig: twee weken audit van processen, data en tools, quick wins, een 12-maands roadmap en een KPI-baseline. Verrekend met de eerste maand.",
+          "AI-afdeling Basis, €12.500 per maand: ongeveer 6 dagen per maand, zes maanden minimum.",
+          "AI-afdeling Embedded, €17.500 per maand: ongeveer 10 dagen per maand, vanaf maand 4.",
+          "Projecten met vast tarief: support-agent €8.500, voice-agent €9.500, KYC- en fraudetriage €7.500, contentpipeline €5.500.",
+        ],
+      },
+      {
+        heading: "Waarom een scan eerst",
+        paragraphs: [
+          "Zonder baseline kun je niet zien of het werkt. De scan legt twee dingen vast: welke processen genoeg volume en vaste regels hebben om te automatiseren, en hoe je over zes maanden toetst of het iets opleverde.",
+        ],
+      },
+      {
+        heading: "Waar je op moet letten bij een aanbieder",
+        bullets: [
+          "Is het budget per maand of per dag, en hoeveel dagen krijg je echt?",
+          "Wie is eigenaar van de code, prompts en data?",
+          "Hoe is de KPI-baseline vastgelegd voordat je start?",
+          "Mag je opzeggen na de minimumtermijn, en met welke termijn?",
+          "Wordt er menselijke goedkeuring gebruikt waar geld of klanten in het spel zijn?",
+        ],
+        paragraphs: [
+          "Vraag ook wat er niet inbegrepen is. Een aanbieder die daar geen antwoord op heeft, heeft de scope niet doordacht.",
+        ],
+      },
+      {
+        heading: "Wanneer het zich terugverdient",
+        paragraphs: [
+          "Een rekenvoorbeeld: drie medewerkers die samen 18 uur per week aan repetitief werk besteden, tegen €45 per uur, kosten €42.000 per jaar. Wordt de helft daarvan overgenomen door een agent, dan is dat €21.000 per jaar; dat dekt bijna twee maanden van de basis.",
+        ],
+        callout:
+          "Reken met wat je zeker weet: uren, tarief en het deel dat echt over te dragen is. De rest is belofte.",
+      },
+      {
+        heading: "Wat niet inbegrepen is",
+        paragraphs: [
+          "We doen geen waardebepaling, geen juridisch of fiscaal advies en geen licentie-aanvragen. En we beloven geen posities in zoekmachines, AI-citaties of omzet.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "ai-readiness-scan-12-vragen",
+    title: "De AI-readiness scan: 12 vragen die bepalen of AI iets oplevert",
+    description:
+      "Twaalf vragen waarmee je zelf inschat of AI bij jullie iets oplevert, en welke antwoorden een goede reden zijn om er nog niet aan te beginnen.",
+    category: "AI-afdeling",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    readTime: "8 min",
+    accent: "cyan",
+    intro:
+      "AI werkt niet in elk bedrijf even goed. Deze twaalf vragen zijn de kern van een readiness scan: ze gaan over volume, regels, data en mensen. Je kunt ze in een uur zelf beantwoorden.",
+    sections: [
+      {
+        heading: "Volume: is er iets te winnen?",
+        paragraphs: [
+          "Zonder volume verdient geen enkele automatisering zich terug.",
+        ],
+        bullets: [
+          "Hoeveel uur per week gaat er op aan hetzelfde terugkerende werk?",
+          "Hoeveel mensen doen dat werk?",
+          "Wat kost een uur van hen, all-in?",
+        ],
+      },
+      {
+        heading: "Regels: kan een machine dit doen?",
+        paragraphs: [
+          "Hoe vaster de regels, hoe betrouwbaarder het resultaat.",
+        ],
+        bullets: [
+          "Zijn de stappen altijd hetzelfde, of is elke klant maatwerk?",
+          "Staat vast wat er in elke situatie moet gebeuren?",
+          "Weten jullie wat een fout antwoord een keer kost?",
+        ],
+      },
+      {
+        heading: "Data en systemen: kan het erbij?",
+        bullets: [
+          "Staat de informatie op één plek, of verspreid over mail, WhatsApp en hoofden?",
+          "Is er API-toegang of export uit je systemen?",
+          "Mag de data naar de cloud, of moet het lokaal blijven?",
+        ],
+        paragraphs: [
+          "Deze vraag bepaalt of je met een cloudmodel werkt of met een eigen model op eigen hardware. Beide kunnen; de kosten en het beheer verschillen.",
+        ],
+      },
+      {
+        heading: "Mensen en governance: durven jullie het aan?",
+        paragraphs: [
+          "Een agent heeft een eigenaar nodig: iemand die beslist wanneer hij live mag en die de kwaliteit bewaakt. Zonder die persoon wordt het een pilot die na drie maanden stopt.",
+        ],
+        bullets: [
+          "Wie beslist of een agent live mag?",
+          "Is er iemand die de antwoorden controleert als het spannend wordt?",
+          "Wat doe je als de agent onzeker is of fout zit?",
+        ],
+        callout:
+          "De beste kandidaten zijn processen met veel volume, vaste regels en een meetbare uitkomst. Antwoorden die beginnen met 'dat verschilt per klant' zijn een uitnodiging om eerst een proces te standaardiseren.",
+      },
+      {
+        heading: "Wanneer de uitkomst 'nog niet doen' is",
+        paragraphs: [
+          "Zijn er geen van deze vragen met ja te beantwoorden, dan is AI nu niet je grootste hefboom. Begin dan met het vastleggen van één proces of met een simpele regelautomatisering. Dat is geen verlies: je hebt de eerste stap van de roadmap dan al.",
+        ],
+      },
+      {
+        heading: "Wat een readiness scan oplevert",
+        paragraphs: [
+          "Een goede scan is geen rapport van tachtig pagina's. Hij levert vier dingen op.",
+        ],
+        bullets: [
+          "Proceskaart van de twee of drie meest kansrijke stromen",
+          "Berekening van uren en kosten per stroom",
+          "Roadmap met wat eerst, wat later en wat niet",
+          "Een KPI-baseline om over zes maanden te toetsen",
+        ],
+        callout:
+          "Bij BonanzaLabs duurt de scan twee weken en kost hij €4.500 excl. btw. Het bedrag wordt verrekend met de eerste maand als je daarna doorgaat.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
