@@ -12,7 +12,7 @@ const PAGE_URL = "https://www.bonanza-labs.com/tools/ai-check";
 export const metadata: Metadata = withPageSocialMetadata({
   title: "AI-potentieel check: wat kan AI je opleveren?",
   description:
-    "Bereken met je eigen cijfers hoeveel uren en euro's er jaarlijks te winnen zijn met AI. Zes vragen, geen e-mailadres, alles in je browser.",
+    "Bereken met je eigen cijfers hoeveel uren en euro's er jaarlijks te winnen zijn met AI. Zonder account; je e-mail is alleen nodig als je de uitkomst wilt ontvangen.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "AI-potentieel check: wat kan AI je opleveren?",
@@ -137,8 +137,8 @@ export default function AiCheckPage() {
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
             Vul aantal mensen, uren en uurtarief in. De check laat zien wat het werk nu kost,
-            welk deel realistisch over te dragen is en welk AI-traject erbij past. Gratis, zonder
-            e-mailadres.
+            welk deel realistisch over te dragen is en welk AI-traject erbij past. Gratis; je
+            e-mail is alleen nodig als je de uitkomst in je mailbox wilt.
           </p>
         </div>
       </section>
