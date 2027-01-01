@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Calculator, UtensilsCrossed, HardHat } from "lucide-react";
+import { ArrowRight, Bot, Calculator, UtensilsCrossed, HardHat } from "lucide-react";
 import SiteNav from "@/components/site-nav";
 import SiteFooter from "@/components/site-footer";
 import { withPageSocialMetadata } from "@/lib/page-metadata";
@@ -10,7 +10,7 @@ const PAGE_URL = "https://www.bonanza-labs.com/tools";
 export const metadata: Metadata = withPageSocialMetadata({
   title: "Gratis rekentools voor horeca en installatie | BonanzaLabs",
   description:
-    "Twee rekenmodellen die met je eigen cijfers laten zien wat gemiste reserveringen en offertes zonder opvolging je per maand kosten.",
+    "Drie rekenmodellen: gemiste reserveringen, offertes zonder opvolging en het AI-potentieel van je organisatie.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Gratis rekentools voor horeca en installatie | BonanzaLabs",
@@ -29,6 +29,14 @@ const tools = [
     title: "Gemiste reserveringen",
     text: "Telefoon tijdens de dienst, berichten na sluitingstijd: bereken wat elke gemiste aanvraag je per maand kost.",
     cta: "Bereken je gemiste omzet",
+  },
+  {
+    href: "/tools/ai-check",
+    icon: Bot,
+    sector: "Grotere organisaties",
+    title: "AI-potentieel",
+    text: "Mensen, uren en uurtarief: bereken wat er jaarlijks te winnen is met AI en welk traject erbij past.",
+    cta: "Bereken je potentieel",
   },
   {
     href: "/tools/gemiste-offertes",
@@ -76,7 +84,7 @@ export default function ToolsPage() {
       </section>
 
       <section className="px-6 pb-24">
-        <div className="mx-auto grid max-w-4xl gap-6 sm:grid-cols-2">
+        <div className="mx-auto grid max-w-4xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {tools.map((tool) => (
             <Link
               key={tool.href}
@@ -107,7 +115,7 @@ export default function ToolsPage() {
           <div className="flex items-start gap-3">
             <Calculator className="mt-0.5 h-5 w-5 text-slate-500" aria-hidden="true" />
             <p className="text-sm leading-relaxed text-slate-600">
-              Beide tools rekenen alleen met wat je zelf invult en bewaren niets: de waarden
+              Alle tools rekenen alleen met wat je zelf invult en bewaren niets: de waarden
               staan in de link, niet in een database. Er is geen e-mailadres, account of
               opvolging nodig.
             </p>
