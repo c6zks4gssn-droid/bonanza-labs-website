@@ -8,14 +8,14 @@ import { withPageSocialMetadata } from "@/lib/page-metadata";
 const PAGE_URL = "https://www.bonanza-labs.com/tools";
 
 export const metadata: Metadata = withPageSocialMetadata({
-  title: "Gratis rekentools voor horeca en installatie | BonanzaLabs",
+  title: "Rekentools: gemiste reserveringen, offertes en AI-potentieel",
   description:
-    "Drie rekenmodellen: gemiste reserveringen, offertes zonder opvolging en het AI-potentieel van je organisatie.",
+    "Drie gratis rekenmodellen: gemiste reserveringen, offertes zonder opvolging en het AI-potentieel van je organisatie. Zonder e-mailadres.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: "Gratis rekentools voor horeca en installatie | BonanzaLabs",
+    title: "Rekentools: gemiste reserveringen, offertes en AI-potentieel",
     description:
-      "Bereken wat gemiste reserveringen en niet-opgevolgde offertes je kosten. Met omzet én brutomarge, zonder e-mailadres.",
+      "Bereken wat gemiste reserveringen, niet-opgevolgde offertes en AI je kosten of opleveren. Met je eigen cijfers, zonder e-mailadres.",
     url: PAGE_URL,
     type: "website",
   },
@@ -76,9 +76,9 @@ export default function ToolsPage() {
             Reken eerst uit wat het je kost
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
-            Twee modellen, allebei met jouw cijfers in plaats van branchegemiddelden. Ze
-            laten de omzet én de marge zien die je misloopt — en of dit je grootste probleem
-            is of niet.
+            Drie modellen waarmee je met je eigen cijfers rekent in plaats van
+            branchegemiddelden. Ze laten zien wat je misloopt aan omzet en marge — en of AI
+            bij jullie iets kan opleveren. Zonder e-mailadres.
           </p>
         </div>
       </section>
