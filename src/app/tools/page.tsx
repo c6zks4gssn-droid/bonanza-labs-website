@@ -10,12 +10,12 @@ const PAGE_URL = "https://www.bonanza-labs.com/tools";
 export const metadata: Metadata = withPageSocialMetadata({
   title: "Rekentools: gemiste reserveringen, offertes en AI-potentieel",
   description:
-    "Drie gratis rekenmodellen: gemiste reserveringen, offertes zonder opvolging en het AI-potentieel van je organisatie. Zonder e-mailadres.",
+    "Drie gratis rekenmodellen: gemiste reserveringen, offertes zonder opvolging en het AI-potentieel van je organisatie. Je e-mail is alleen nodig als je de uitkomst wilt ontvangen.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Rekentools: gemiste reserveringen, offertes en AI-potentieel",
     description:
-      "Bereken wat gemiste reserveringen, niet-opgevolgde offertes en AI je kosten of opleveren. Met je eigen cijfers, zonder e-mailadres.",
+      "Bereken wat gemiste reserveringen, niet-opgevolgde offertes en AI je kosten of opleveren. Met je eigen cijfers.",
     url: PAGE_URL,
     type: "website",
   },
@@ -78,7 +78,7 @@ export default function ToolsPage() {
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
             Drie modellen waarmee je met je eigen cijfers rekent in plaats van
             branchegemiddelden. Ze laten zien wat je misloopt aan omzet en marge — en of AI
-            bij jullie iets kan opleveren. Zonder e-mailadres.
+            bij jullie iets kan opleveren. Zonder account.
           </p>
         </div>
       </section>
@@ -115,9 +115,10 @@ export default function ToolsPage() {
           <div className="flex items-start gap-3">
             <Calculator className="mt-0.5 h-5 w-5 text-slate-500" aria-hidden="true" />
             <p className="text-sm leading-relaxed text-slate-600">
-              Alle tools rekenen alleen met wat je zelf invult en bewaren niets: de waarden
-              staan in de link, niet in een database. Er is geen e-mailadres, account of
-              opvolging nodig.
+              Alle tools rekenen alleen met wat je zelf invult; de waarden staan in de link,
+              niet in een database. Alleen als je bij de AI-check je e-mail invult om de
+              uitkomst te ontvangen, bewaren we dat e-mailadres en je berekening
+              (twee jaar, zie de privacyverklaring).
             </p>
           </div>
         </div>

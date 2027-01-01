@@ -19,6 +19,7 @@ const sections = [
       "Afhankelijk van hoe je de website gebruikt, verwerken we je naam, e-mailadres, telefoonnummer, bedrijfsinformatie, berichtinhoud, bronpagina, IP-adres, browserinformatie en technische loggegevens.",
       "Voor een ServeFlow-pilot kunnen we daarnaast informatie verwerken over de locatie, reserveringsroute, openingstijden, gewenste berichtinhoud en contactpersonen die nodig zijn om de afgesproken flow in te richten.",
       "Bij een Stripe-betaling ontvangen we betaalstatus, het gekozen product, bedrag, valuta, klantidentificatie en contactgegevens. Volledige kaartgegevens worden door Stripe verwerkt en niet door BonanzaLabs opgeslagen.",
+      "Als je in de AI-potentieel-check je e-mailadres invult, gebruiken we je e-mailadres en de door jou ingevulde berekening eenmalig om je de uitkomst te mailen. Je kunt op die mail antwoorden met \"verwijder\" om je gegevens te laten wissen.",
     ],
   },
   {

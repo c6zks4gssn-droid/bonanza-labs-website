@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { ArrowRight, RotateCcw } from "lucide-react";
 
@@ -42,6 +42,12 @@ function clamp(value: number, min: number, max: number) {
 export default function AiPotentieelCheck() {
   const [values, setValues] = useState(DEFAULTS);
   const [hydrated, setHydrated] = useState(false);
+  const [email, setEmail] = useState("");
+  const [firstName, setFirstName] = useState("");
+  const [consent, setConsent] = useState(false);
+  const [honeypot, setHoneypot] = useState("");
+  const [sendState, setSendState] = useState<"idle" | "sending" | "done" | "error">("idle");
+  const [sendError, setSendError] = useState("");
 
   // Deelbare link: waarden uit de URL lezen bij het laden.
   useEffect(() => {
@@ -143,6 +149,52 @@ export default function AiPotentieelCheck() {
       unit: "euro",
     },
   ];
+
+  const handleSend = useCallback(
+    async (event: FormEvent<HTMLFormElement>) => {
+      event.preventDefault();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+        setSendError("Voer een geldig e-mailadres in.");
+        return;
+      }
+      if (!consent) {
+        setSendError("Zet het vinkje voor toestemming.");
+        return;
+      }
+      setSendState("sending");
+      setSendError("");
+      try {
+        const response = await fetch("/api/leads", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: firstName.trim() || "AI-check bezoeker",
+            email: email.trim(),
+            source: "ai-potentieel-check",
+            page: window.location.href,
+            website: honeypot,
+            aiCheck: {
+              people: values.people,
+              hours: values.hours,
+              rate: values.rate,
+              adoption: values.adoption,
+            },
+          }),
+        });
+        if (!response.ok) {
+          const data = await response.json().catch(() => ({}));
+          setSendError(data.error || "Er ging iets mis. Probeer het later opnieuw.");
+          setSendState("error");
+          return;
+        }
+        setSendState("done");
+      } catch {
+        setSendError("Er ging iets mis. Probeer het later opnieuw.");
+        setSendState("error");
+      }
+    },
+    [email, firstName, consent, honeypot, values]
+  );
 
   return (
     <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
@@ -284,9 +336,92 @@ export default function AiPotentieelCheck() {
         <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
           <p className="text-sm leading-relaxed text-slate-600">
             Dit is een rekenmodel, geen belofte. Het telt alleen wat je zelf invult: aantal
-            mensen, uren, uurtarief en het deel dat realistisch over te dragen is. Alles blijft
-            in je browser; er wordt niets opgeslagen of verstuurd.
+            mensen, uren, uurtarief en het deel dat realistisch over te dragen is. Zolang je
+            niets invult, blijft alles in je browser.
           </p>
+
+          {sendState === "done" ? (
+            <p
+              className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800"
+              role="status"
+            >
+              Gedaan — je krijgt de berekening binnen een minuut in je mailbox. Geen mail? Kijk
+              in je spam.
+            </p>
+          ) : (
+            <form onSubmit={handleSend} className="mt-5 space-y-3">
+              <p className="text-sm font-semibold text-slate-900">
+                Wil je deze berekening in je mailbox?
+              </p>
+              <div className="grid gap-3 sm:grid-cols-2">
+                <label className="block text-sm">
+                  <span className="mb-1 block text-slate-600">Voornaam (optioneel)</span>
+                  <input
+                    type="text"
+                    name="firstName"
+                    autoComplete="given-name"
+                    maxLength={60}
+                    value={firstName}
+                    onChange={(event) => setFirstName(event.target.value)}
+                    className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-amber-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                  />
+                </label>
+                <label className="block text-sm">
+                  <span className="mb-1 block text-slate-600">E-mail</span>
+                  <input
+                    type="email"
+                    name="email"
+                    required
+                    maxLength={254}
+                    autoComplete="email"
+                    placeholder="je@bedrijf.nl"
+                    value={email}
+                    onChange={(event) => setEmail(event.target.value)}
+                    className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-amber-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                  />
+                </label>
+              </div>
+              <input
+                type="text"
+                name="website"
+                value={honeypot}
+                onChange={(event) => setHoneypot(event.target.value)}
+                className="hidden"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+              />
+              <label className="flex items-start gap-2 text-xs leading-relaxed text-slate-600">
+                <input
+                  type="checkbox"
+                  checked={consent}
+                  onChange={(event) => setConsent(event.target.checked)}
+                  className="mt-0.5 h-4 w-4 accent-amber-500"
+                />
+                <span>
+                  Ik geef toestemming om mijn e-mail te gebruiken voor deze berekening en het
+                  antwoord daarop. Zie de{" "}
+                  <Link href="/privacy" className="underline">
+                    privacyverklaring
+                  </Link>
+                  .
+                </span>
+              </label>
+              {sendError ? (
+                <p className="text-sm text-red-600" role="alert">
+                  {sendError}
+                </p>
+              ) : null}
+              <button
+                type="submit"
+                disabled={sendState === "sending"}
+                className="inline-flex items-center gap-2 rounded-full border border-slate-900 px-5 py-3 text-sm font-semibold text-slate-900 transition hover:bg-slate-900 hover:text-white disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:ring-offset-2"
+              >
+                {sendState === "sending" ? "Bezig…" : "Stuur mij de berekening"}
+              </button>
+            </form>
+          )}
+
           <Link
             href="/contact"
             className="mt-5 inline-flex items-center gap-2 rounded-full bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:ring-offset-2"
