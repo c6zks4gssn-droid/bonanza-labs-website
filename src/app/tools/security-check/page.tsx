@@ -44,7 +44,7 @@ const faqs = [
   {
     question: "Is dit een penetratietest?",
     answer:
-      "Nee. De check kijkt naar de publieke configuratie: headers, TLS en DNS. Er wordt niets geprobeerd wat schade kan doen en er worden geen wachtwoorden of invoices getest. Voor een echte test met toestemming en scope is er een apart traject.",
+      "Nee. De check kijkt naar de publieke configuratie: headers, TLS en DNS. Er wordt niets geprobeerd wat schade kan doen en er worden geen wachtwoorden of injecties getest. Voor een echte test met toestemming en scope is er een apart traject.",
   },
   {
     question: "Mag ik elke site invullen?",

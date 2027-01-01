@@ -3,16 +3,17 @@ import { withPageSocialMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = withPageSocialMetadata({
-  title: "Over Clarence Etnel en BonanzaLabs in Groningen",
+  // absolute: de root-template plakt anders "| BonanzaLabs" erachter en dan staat de merknaam er dubbel.
+  title: { absolute: "Over Clarence Etnel en BonanzaLabs | AI uit Groningen" },
   description:
-    "BonanzaLabs is de onderneming van Clarence Etnel in Groningen voor praktische automatisering in horeca, bouw en installatie. KvK 88564517.",
+    "BonanzaLabs is het bedrijf van Clarence Etnel in Groningen. Hij bouwt AI-agents en automatisering die je team werk uit handen nemen.",
   alternates: {
     canonical: "https://www.bonanza-labs.com/over-ons",
   },
   openGraph: {
-    title: "Over BonanzaLabs — Praktische automatisering vanuit Groningen",
+    title: "Over Clarence Etnel en BonanzaLabs | AI uit Groningen",
     description:
-      "Nederlandse eenmanszaak voor afgebakende automatiseringspilots en implementaties.",
+      "BonanzaLabs is het bedrijf van Clarence Etnel in Groningen. Hij bouwt AI-agents en automatisering die je team werk uit handen nemen.",
     url: "https://www.bonanza-labs.com/over-ons",
     siteName: "BonanzaLabs",
     type: "website",
