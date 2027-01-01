@@ -41,6 +41,21 @@ const deliverables = [
   "Overzicht van opvolgmomenten en uitzonderingen",
 ];
 
+const handoverSteps = [
+  {
+    title: "Proceskaart",
+    text: "Vastleggen hoe aanvragen, offertes, planning en onderhoud nu echt lopen — en waar het van jouw hoofd afhangt.",
+  },
+  {
+    title: "Automatiseren",
+    text: "Intake, opvolging en onderhoudsherinneringen in TradeFlow, met menselijke controle op prijs en uitzonderingen.",
+  },
+  {
+    title: "Overdrachtsdossier",
+    text: "Één map met werkwijze, tarieven, afspraken en klant- en onderhoudshistorie: precies wat een koper in due diligence opvraagt.",
+  },
+];
+
 const faq = [
   {
     q: "Maakt TradeFlow automatisch offertes zonder controle?",
@@ -53,6 +68,10 @@ const faq = [
   {
     q: "Is TradeFlow alleen voor grote bouwbedrijven?",
     a: "Nee. De eerste doelgroep is juist het kleinere en middelgrote bouw- en installatiebedrijf waar aanvragen, offertes en WhatsApp-opvolging nog veel handwerk vragen.",
+  },
+  {
+    q: "Kan TradeFlow mijn bedrijf overdrachtsklaar maken?",
+    a: "TradeFlow legt de aanvraag- en offertestroom vast en automatiseert de opvolging, zodat het bedrijf minder van de eigenaar afhangt. We doen geen waardebepaling of overnamebegeleiding; het overdrachtsdossier is een map met werkwijze, tarieven en historie die een koper of zijn accountant kan inzien.",
   },
   {
     q: "Wat kost de implementatie?",
@@ -239,6 +258,49 @@ export default function TradeFlowPage() {
                 <p className="mt-4 text-sm leading-relaxed text-white/60">{item.a}</p>
               </details>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-white/10 px-6 py-20">
+        <div className="mx-auto max-w-6xl">
+          <div className="grid gap-10 md:grid-cols-[.9fr_1.1fr]">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-violet-300">Voor eigenaren die overdragen</p>
+              <h2 className="mt-4 text-3xl font-black md:text-4xl">Overdrachtsklaar: een bedrijf dat zonder jou draait</h2>
+              <p className="mt-5 leading-relaxed text-white/60">
+                Wie richting pensionering gaat en geen opvolger heeft, laat waarde liggen in dingen die nooit zijn
+                vastgelegd: hoe aanvragen binnenkomen, wie de offerte opvolgt, wanneer onderhoud plaatsvindt. Een koper
+                koopt geen gereedschap maar een bedrijf dat zonder de eigenaar functioneert. Volgens ABN AMRO wil twee
+                derde van de Nederlandse ondernemers binnen tien jaar stoppen; in het kleinbedrijf overweegt 35%
+                overdracht binnen vijf jaar en is 83% daarvan niet voorbereid (Kleinbedrijf Index, 2026).
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-white/50">
+                Wij doen geen waardebepaling of overnamebegeleiding. We maken de operatie overdraagbaar: processen,
+                automatisering en dossiervorming.
+              </p>
+            </div>
+            <ol className="grid gap-3">
+              {handoverSteps.map((step, index) => (
+                <li key={step.title} className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-violet-400/20 text-xs font-bold text-violet-200">{index + 1}</span>
+                  <div>
+                    <p className="font-semibold">{step.title}</p>
+                    <p className="mt-1 text-sm leading-relaxed text-white/60">{step.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+            <Link
+              href="/contact" data-track="tradeflow-overdrachtsklaar"
+              data-cta="tradeflow-overdrachtsklaar"
+              className="inline-flex items-center gap-2 rounded-xl border border-violet-400/40 px-6 py-3 font-semibold text-white hover:border-violet-300"
+            >
+              Vraag de overdrachtscan aan <ArrowRight className="h-4 w-4" />
+            </Link>
+            <span className="text-sm text-white/50">Start met een Flow Assessment van {formatEuro(PRICES.flowAssessment)} excl. btw.</span>
           </div>
         </div>
       </section>
