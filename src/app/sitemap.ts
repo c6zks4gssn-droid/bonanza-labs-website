@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/tools/gemiste-offertes`, changeFrequency: "monthly", priority: 0.85 },
     { url: `${baseUrl}/tools/ai-check`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/tools/security-check`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/tools/geo-scan`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/voorwaarden`, changeFrequency: "yearly", priority: 0.35 },
     { url: `${baseUrl}/privacy`, changeFrequency: "yearly", priority: 0.35 },
     { url: `${baseUrl}/cookies`, changeFrequency: "yearly", priority: 0.2 },

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Bot, Calculator, HardHat, ShieldCheck, UtensilsCrossed } from "lucide-react";
+import { ArrowRight, Bot, Calculator, HardHat, Search, ShieldCheck, UtensilsCrossed } from "lucide-react";
 import SiteNav from "@/components/site-nav";
 import SiteFooter from "@/components/site-footer";
 import { withPageSocialMetadata } from "@/lib/page-metadata";
@@ -10,7 +10,7 @@ const PAGE_URL = "https://www.bonanza-labs.com/tools";
 export const metadata: Metadata = withPageSocialMetadata({
   title: "Rekentools: gemiste reserveringen, offertes en AI-potentieel",
   description:
-    "Drie gratis rekenmodellen: gemiste reserveringen, offertes zonder opvolging en het AI-potentieel van je organisatie. Je e-mail is alleen nodig als je de uitkomst wilt ontvangen.",
+    "Drie gratis rekenmodellen plus twee site-checks (security en GEO): wat gemiste reserveringen, offertes en AI-potentieel je opleveren, en of Google en AI je site kunnen lezen.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Rekentools: gemiste reserveringen, offertes en AI-potentieel",
@@ -37,6 +37,14 @@ const tools = [
     title: "Security-check",
     text: "Headers, CSP, TLS en mailauthenticatie: zie in seconden hoe je site ervoor staat en wat je eerst fixt.",
     cta: "Check je site",
+  },
+  {
+    href: "/tools/geo-scan",
+    icon: Search,
+    sector: "Elke site",
+    title: "GEO-scan",
+    text: "Kan AI je site lezen? Tekst in de HTML, AI-crawlers, schema, llms.txt en sitemap — met score en drie fixes.",
+    cta: "Check je GEO-basis",
   },
   {
     href: "/tools/ai-check",
@@ -84,9 +92,8 @@ export default function ToolsPage() {
             Reken eerst uit wat het je kost
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
-            Drie modellen waarmee je met je eigen cijfers rekent in plaats van
-            branchegemiddelden. Ze laten zien wat je misloopt aan omzet en marge — en of AI
-            bij jullie iets kan opleveren. Zonder account.
+            Reken met je eigen cijfers — en check in seconden de techniek van je site:
+            security en GEO. Drie rekenmodellen, de security-check en de GEO-scan. Zonder account.
           </p>
         </div>
       </section>
