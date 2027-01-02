@@ -74,13 +74,26 @@ export default function OverOnsPage() {
         </motion.div>
       </section>
 
+      <section className="mx-auto max-w-4xl px-6 py-16">
+        <p className="text-sm font-semibold uppercase tracking-[0.25em] text-violet-300">Waarom ik dit doe</p>
+        <h2 className="mt-4 text-3xl font-black md:text-4xl">Eerst bewijs, dan uitbreiden</h2>
+        <div className="mt-6 space-y-4 text-lg leading-relaxed text-white/65">
+          <p>
+            Elke week zie ik bedrijven betalen voor werk dat een agent 24 uur per dag kan doen: dezelfde vragen
+            beantwoorden, offertes overtypen, afspraken heen en weer mailen. Ik bouw liever het systeem dat dat
+            overneemt — en test het eerst op één proces, zodat je ziet of het werkt vóór je verder investeert.
+          </p>
+          <p>
+            Ik gebruik AI-agents ook in mijn eigen ondernemingen. Zo merk ik zelf wat werkt en wat in de praktijk
+            tegenvalt.
+          </p>
+        </div>
+      </section>
+
       <section className="border-y border-white/10 bg-[#0A0E18] px-6 py-16">
         <div className="mx-auto max-w-5xl">
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-violet-300">Zo werk ik</p>
           <h2 className="mt-4 text-3xl font-black md:text-4xl">Klein beginnen, testen, en pas dan uitbreiden</h2>
-          <p className="mt-5 max-w-3xl leading-relaxed text-white/60">
-            Ik gebruik AI-agents ook in mijn eigen ondernemingen. Zo merk ik zelf wat werkt en wat in de praktijk tegenvalt.
-          </p>
           <ol className="mt-10 grid gap-5 md:grid-cols-3">
             {steps.map((step, index) => (
               <li key={step.title} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
